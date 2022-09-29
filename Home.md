@@ -1,5 +1,5 @@
 
-**Vini 🥚 Mini 🥜**
+**🥜 Vini Mini 🥚**
 
 * [Debriefing 📝](https://github.com/Nazneen05x/the-client-case/wiki/Debriefing-%F0%9F%93%9D)
 * [Analyseren 🔍](https://github.com/Nazneen05x/the-client-case/wiki/Analyseren-%F0%9F%94%8D)
