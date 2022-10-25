@@ -3,6 +3,12 @@ Dit is ons geschreven debriefing voor onze opdrachtgever Vini Mini. Deze debrief
 
 ***
 
+![image](https://user-images.githubusercontent.com/112861261/197739335-5712484f-2baa-40c7-9a75-059f41fbd902.png)
+
+
+***
+
+
 ![image](https://user-images.githubusercontent.com/112861261/195181889-8e777dea-ce13-4926-a90e-47f2bb93492c.png)
 
 ![image](https://user-images.githubusercontent.com/112861261/195181331-bb8cc58e-33b1-40a5-84ba-6ae26ea0657b.png)
