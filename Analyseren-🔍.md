@@ -12,7 +12,7 @@ Op dit moment verkopen ze alleen pinda producten. Ze willen in de toekomst uitbr
 
 ![image](https://user-images.githubusercontent.com/112861261/197806646-172dd978-c267-447b-bf2d-6f483ab9431e.png)
 
-## Debriefing 📝
+## Briefing - debriefing 📝
 
 Voordat we beginnen met het lezen en het uitkiezen van een user story en het maken van een ontwerp. Moet wij eerst een debriefing schrijven en dan opsturen naar onze opdrachtgevers. In de debriefing komt alle belangrijke informatie te staan over deadlines, wat er allemaal moet gebeuren enz. Het is een brief om te laten weten aan de opdrachtgevers, of wij hebben begrepen wat de bedoeling is.
 
